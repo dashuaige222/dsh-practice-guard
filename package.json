@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "Guardrails for DeepSeek Harness (DSH): deny reads/writes on protected paths, auto-format edited files, and run a check gate before the agent stops — plus a bundled best-practices skill.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dashuaige222/dsh-practice-guard.git"
+  },
+  "homepage": "https://github.com/dashuaige222/dsh-practice-guard#readme",
+  "bugs": {
+    "url": "https://github.com/dashuaige222/dsh-practice-guard/issues"
+  },
   "type": "module",
   "main": "src/index.js",
   "exports": {
