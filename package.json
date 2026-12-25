@@ -1,0 +1,42 @@
+{
+  "name": "dsh-practice-guard",
+  "version": "0.1.0",
+  "description": "Guardrails for DeepSeek Harness (DSH): deny reads/writes on protected paths, auto-format edited files, and run a check gate before the agent stops — plus a bundled best-practices skill.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-0 <0.4.0",
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "guardrails",
+    "hooks",
+    "best-practices",
+    "stop-check"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}

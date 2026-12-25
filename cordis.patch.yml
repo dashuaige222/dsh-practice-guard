@@ -1,0 +1,13 @@
+# dsh-practice-guard bundle patch: mount this plugin into a DSH profile.
+#
+# The bundle entry only layers this patch; without the `insert` row below the
+# package would be installed but never loaded. The plugin id is
+# `practice-guard`, so a profile-level patch can override its config with:
+#
+#   - id: practice-guard
+#     config:
+#       readDeny: ["**/.env", "**/secrets/**"]
+#
+- insert:
+    - id: practice-guard
+      name: dsh-practice-guard
